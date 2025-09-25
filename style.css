@@ -17,9 +17,10 @@ body {
 .container {
     text-align: center;
     background-color: rgb(102, 102, 99);
-    padding: 30px;
+    padding: 50px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba (0,0,0,0);
+    border: 5px solid rgb(35, 196, 236);
 }
 
 h1 {
