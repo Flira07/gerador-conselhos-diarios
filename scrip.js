@@ -1,7 +1,17 @@
 const conselho = [
-    "Just do It",
-    "No Pain No Gain",
-    "The last shall be Frist"
+    "Just do It.",
+    "No Pain No Gain.",
+    "The Last Shall Be Frist.",
+    "Advice Comforts But example DRAGS!",
+    "Becoming is Better Than Being.",
 ];
 
-console.log("Arquivo de script carregado. Array de conselhos pronto.");
+const conselhoTexto = document.getElementById('conselhoTexto');
+const novoConselhoBtn = document.getElementById('novoConselhoBtn');
+
+    function gerarConselho ( ) {
+        const indice = Math.floor(Math.random() * (conselho.length +1));
+        conselhoTexto.textContent = conselho [indice];
+    }
+
+    novoConselhoBtn.addEventListener('click', gerarConselho);
